@@ -5,6 +5,8 @@ Symfony AI and MCP Hackathon. It is the missing language runner for
 AER-1: the reference kit ships conformant runners in several
 languages, and until now none of them was PHP.
 
+Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
+
 Zambo is the verifiable work layer for AI. When an agent finishes a
 job, Zambo issues an AER-1 receipt for it: a small JSON record that
 commits to the exact bytes of the saved result. Anyone holding the
