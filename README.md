@@ -16,11 +16,15 @@ worth proving: "done" becomes something you can check, not something
 you have to trust.
 
 The standard is AER-1, published as the IETF Internet-Draft
-draft-zambo-aer1-26. The public conformance corpus (143 vectors,
-146 checks, kit v1.5.7) is the test that decides whether a verifier
-is conformant. Earlier third-party PHP attempts were checked against
-it and were not conformant. This one is, and the corpus is bundled
-here so you can re-run the test yourself.
+draft-zambo-aer1-26. The public conformance corpus is the test that
+decides whether a verifier is conformant. The current published set
+is kit 1.6.1 (143 vectors, 146 checks, evaluated-set digest
+sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2).
+This repository bundles the earlier kit 1.5.7 set (143 vectors,
+146 checks), which stays frozen, and this runner is measured against
+that bundled set below. Earlier third-party PHP attempts were checked
+against the corpus and were not conformant. This one is, and the
+bundled corpus is here so you can re-run the test yourself.
 
 ## Five-minute start
 
@@ -47,11 +51,12 @@ A green corpus run ends with:
 CONFORMANCE OK: 143 vectors, 146 checks, sha256:60bf73f325793e16843370cfa24903bb0d017525cb297e42bebc35857e2db0d2
 ```
 
-That digest is the published evaluated-set digest of the corpus.
-The runner hash-checks every corpus file against the published
-record (corpus/corpus.json) before evaluating it, and prints the
-exact set of vectors it evaluated, so a pass here is a pass over the
-same bytes everyone else tests against.
+That digest is the published evaluated-set digest of the kit 1.5.7
+corpus bundled here. The runner hash-checks every corpus file
+against the published record (corpus/corpus.json) before evaluating
+it, and prints the exact set of vectors it evaluated, so a pass here
+is a pass over the same bytes everyone else tested against for that
+set. The runner has not been re-measured against kit 1.6.1.
 
 ## Measured results
 
@@ -59,7 +64,7 @@ Measured on 2026-11-09 with PHP 8.3.6 (CLI) on Linux:
 
 - 143 vectors, 146 checks: all pass.
 - The evaluated-set digest computed by this runner equals the
-  published digest, sha256:60bf73f325793e16843370cfa24903bb0d017525cb297e42bebc35857e2db0d2.
+  published kit 1.5.7 digest, sha256:60bf73f325793e16843370cfa24903bb0d017525cb297e42bebc35857e2db0d2.
 
 ## The MCP server: check the job before you believe it
 
@@ -152,7 +157,7 @@ bin/conformance.php   the corpus harness
 bin/verify.php        one-artifact verification CLI
 bin/mcp-server.php    MCP server entry point
 demo/demo.php         the ninety-second demo
-corpus/               the published corpus, byte for byte:
+corpus/               the kit 1.5.7 corpus, byte for byte:
                       corpus.json (the record), base/ (the base
                       corpus), workflow-merkle-seq-output-v1.json
 ```
@@ -165,6 +170,6 @@ corpus/               the published corpus, byte for byte:
 
 ## License
 
-MIT. See LICENSE. The corpus under corpus/ is the published AER-1
-conformance corpus and ships under the same license file, whose
-digest is recorded in the corpus record itself.
+MIT. See LICENSE. The corpus under corpus/ is the kit 1.5.7 AER-1
+conformance corpus (the frozen prior set) and ships under the same
+license file, whose digest is recorded in the corpus record itself.
