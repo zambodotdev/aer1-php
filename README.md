@@ -165,7 +165,7 @@ corpus/               the kit 1.5.7 corpus, byte for byte:
 ## Links
 
 - The draft: https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
-- The corpus record: https://zambo.dev/aer1/corpus.json
+- The corpus record: https://zambo.dev/aer-1/corpus.json
 - Zambo: https://zambo.dev
 
 ## License
