@@ -1,5 +1,7 @@
 # AER-1 for PHP
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 A PHP verifier for AER-1 receipts and workflow receipts, built for the
 Symfony AI and MCP Hackathon. It is the missing language runner for
 AER-1: the reference kit ships conformant runners in several
